@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Avalia</title>
+    <item>
+      <title>Versão 1.1.0</title>
+      <pubDate>Tue, 01 Dec 2026 02:11:15 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Primeira versão com atualização automática. Novidades: comparação de correções, visão geral em PDF por aluno, relatório da turma, aviso de respostas parecidas, correção em segundo plano e gasto de cota por correção.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.0/Avalia-1.1.0.zip" type="application/octet-stream" sparkle:edSignature="0SsgYnzNGGB+A5EgCMS+AVb2M30Vfan+/Mvleva9xIROLNM5Ofv2EUrgQ7iE7292R0B01KqqDjHJ/Y6ogQR2Bg==" length="2642878" />
+    </item>
+
+  </channel>
+</rss>
