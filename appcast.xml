@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.1.1</title>
+      <pubDate>Tue, 01 Dec 2026 14:16:23 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Correções de layout em janela menor: botões da tela Corrigir com o mesmo tamanho, cartões com a mesma altura, botões da visão geral e rodapé do aluno não quebram mais.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.1/Avalia-1.1.1.zip" type="application/octet-stream" sparkle:edSignature="/FZtcU/bU4qHCdrCIR+shseLe3T57hoGRAzpwZoMcJgmBeQpGrR949sSprSSGT5iWVXNHZ6NZ6ajvPqTeRlLCQ==" length="2651074" />
+    </item>
+    <item>
       <title>Versão 1.1.0</title>
       <pubDate>Tue, 01 Dec 2026 02:11:15 +0000</pubDate>
       <sparkle:version>3</sparkle:version>
@@ -11,6 +20,5 @@
       <description><![CDATA[<p>Primeira versão com atualização automática. Novidades: comparação de correções, visão geral em PDF por aluno, relatório da turma, aviso de respostas parecidas, correção em segundo plano e gasto de cota por correção.</p>]]></description>
       <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.0/Avalia-1.1.0.zip" type="application/octet-stream" sparkle:edSignature="0SsgYnzNGGB+A5EgCMS+AVb2M30Vfan+/Mvleva9xIROLNM5Ofv2EUrgQ7iE7292R0B01KqqDjHJ/Y6ogQR2Bg==" length="2642878" />
     </item>
-
   </channel>
 </rss>
