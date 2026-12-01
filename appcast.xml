@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.1.2</title>
+      <pubDate>Tue, 01 Dec 2026 14:19:52 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>O app procura atualizações ao abrir e ao voltar para a frente. Menu dos Ajustes sem nomes cortados.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.2/Avalia-1.1.2.zip" type="application/octet-stream" sparkle:edSignature="ZaSK3Km9g72ReD2j3uoPzk5Lz4HSCjShzLSlNHP4ovAVMLckXPwMU4bWt44ynRHXk9UaqovEYRM8/WwxH4S/BQ==" length="2656185" />
+    </item>
+    <item>
       <title>Versão 1.1.1</title>
       <pubDate>Tue, 01 Dec 2026 14:16:23 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
