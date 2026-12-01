@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.1.7</title>
+      <pubDate>Tue, 01 Dec 2026 15:02:26 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Visão geral da turma em PDF: média geral, nota de cada aluno e cada questão ou critério com os comentários. Vale para prova e trabalho.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.7/Avalia-1.1.7.zip" type="application/octet-stream" sparkle:edSignature="D3IqirUUg6Ep6uXG/os1vRtIJ601EzCtCWXRpzy9I2JQndgrfXlidiDuM6puPFsJID/hIHvarZ67gz3ZWScPAA==" length="2804143" />
+    </item>
+    <item>
       <title>Versão 1.1.6</title>
       <pubDate>Tue, 01 Dec 2026 14:52:51 +0000</pubDate>
       <sparkle:version>16</sparkle:version>
