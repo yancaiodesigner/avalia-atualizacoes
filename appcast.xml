@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.1.12</title>
+      <pubDate>Wed, 02 Dec 2026 18:31:32 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Correção mais rigorosa (a IA analisa cada critério antes de dar os pontos). Arquivo que não combina com o modelo de correção é avisado na hora, para a fila e não vai para o histórico nem conta no limite do Gemini.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.12/Avalia-1.1.12.zip" type="application/octet-stream" sparkle:edSignature="WZ59BWRngjFuLk6/r7Yej/SMqdDPtsgul+pMbYB3rxS+BCZihWHSvmLzAV10GNt3t0b0NnUYM9z/fzugLJOADg==" length="2354180" />
+    </item>
+    <item>
       <title>Versão 1.1.11</title>
       <pubDate>Wed, 02 Dec 2026 17:06:13 +0000</pubDate>
       <sparkle:version>26</sparkle:version>
