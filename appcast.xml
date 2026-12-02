@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.2.0</title>
+      <pubDate>Wed, 02 Dec 2026 19:03:39 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Agora cada professor entra com a própria conta. Quem ainda não tem acesso faz o pedido pelo app e o administrador libera. Novidades: telas de entrar, pedir acesso e código por e-mail, aba Conta nos Ajustes e área de acessos para o administrador.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.2.0/Avalia-1.2.0.zip" type="application/octet-stream" sparkle:edSignature="hKoIJ58NhSfWuS3vYP1VhC2wSdWveT5LNHpvmz7qzQwaNLsDr9TCeNQxb0PxZWUNZnooeXK7PuwjxsNantRNCQ==" length="2646709" />
+    </item>
+    <item>
       <title>Versão 1.1.12</title>
       <pubDate>Wed, 02 Dec 2026 18:31:32 +0000</pubDate>
       <sparkle:version>30</sparkle:version>
