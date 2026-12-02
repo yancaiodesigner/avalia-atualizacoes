@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.1.11</title>
+      <pubDate>Wed, 02 Dec 2026 17:06:13 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Gemini: quando os modelos mais novos estão sobrecarregados, o app passa a tentar logo os de outra linha (lite e 2.5), que costumam ter folga.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.11/Avalia-1.1.11.zip" type="application/octet-stream" sparkle:edSignature="KJUTWsHKEMeM037+db8hS3MPXO52Hh99omlfg8aM5HKQhPgNVJx90RqEfA475ygnHOML4RO+fN01P+Kcmzq9DQ==" length="2349294" />
+    </item>
+    <item>
       <title>Versão 1.1.10</title>
       <pubDate>Wed, 02 Dec 2026 15:44:14 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
