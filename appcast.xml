@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.4.2</title>
+      <pubDate>Thu, 03 Dec 2026 23:02:29 +0000</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Abertura animada do logo ao abrir o app (um clique pula).</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.4.2/Avalia-1.4.2.zip" type="application/octet-stream" sparkle:edSignature="SpFOq99znloA+w2HiKMMnXUJfT4owZ/uDqjFxP3TVEzyWsQuj0RkgZkYxicHhF4s1m+Zm1Lt9zqogU1GMBhdAg==" length="2851629"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.4.1</title>
       <pubDate>Thu, 03 Dec 2026 20:29:03 +0000</pubDate>
       <sparkle:version>50</sparkle:version>
@@ -185,6 +194,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bIUQmW2OBw6tELC37Z/GKOounUlB40E5e20OfVT3XkMyH/27gUtuCn621HfWy8vB+AJOPG8Jts7ZYOjw2LX4Ag==
-length: 16989
+edSignature: YgPkDyLsC7zL0ihYUVSUyEtL1NFTChMIrawl/U+Th+u716eDa4uKAi0eHXEWuAHxHBq7JeohZY6rN+Iv4IpBCw==
+length: 17692
 -->
