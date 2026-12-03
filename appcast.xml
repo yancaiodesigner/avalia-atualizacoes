@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.4.0</title>
+      <pubDate>Thu, 03 Dec 2026 18:35:02 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Segurança no acesso: o app autenticador do celular pode ser o segundo fator (obrigatório para o responsável pelos acessos), e o app só abre sem internet com uma liberação assinada pelo servidor, que vale até 3 dias. Na primeira abertura depois de atualizar, conecte-se à internet.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.4.0/Avalia-1.4.0.zip" type="application/octet-stream" sparkle:edSignature="5uE+OCzqH6d8+ZkIXuLv1eEgmRDvgeF92TQi5vQkekJPSaqbFmCCqHtfphfrK4eQT+7LhaS37hYqFseMSmf/AA==" length="2822911"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.3.3</title>
       <pubDate>Thu, 03 Dec 2026 18:19:24 +0000</pubDate>
       <sparkle:version>43</sparkle:version>
@@ -167,6 +176,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 36/KcxmUetKM3UsNQJFlzILvZ508+2Znqsdv3XfZaTb8zyWDGcabJ33iQmnfb7kyDBHuQNUjhonOtjKVefrDAw==
-length: 15237
+edSignature: rH68pCn/XSB6rX+6tA76g9xUG0Qvqo04F7EBXaZvrSyRAFI+CkaqjRveCoaMiuNAkNfBco/1vEJjHfrSuTVpCw==
+length: 16171
 -->
