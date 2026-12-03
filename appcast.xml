@@ -3,6 +3,15 @@
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.3.2</title>
+      <pubDate>Thu, 03 Dec 2026 17:44:48 +0000</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Tela do código de dois fatores: o envelope não fica mais cortado por uma linha e sumiu o quadradinho verde entre as caixas.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.2/Avalia-1.3.2.zip" type="application/octet-stream" sparkle:edSignature="G9MlLl6SZNjIJE7OEu3xNNbh+zoELpgw31Wp2zRtT75QjYjhek43Itttj6OO15tBySaywFkf0YZYFK8GtbU7CA==" length="2770091" />
+    </item>
+    <item>
       <title>Versão 1.3.1</title>
       <pubDate>Thu, 03 Dec 2026 04:43:53 +0000</pubDate>
       <sparkle:version>37</sparkle:version>
