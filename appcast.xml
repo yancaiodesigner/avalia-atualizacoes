@@ -1,7 +1,17 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Avalia</title>
+    <item>
+      <title>Versão 1.3.3</title>
+      <pubDate>Thu, 03 Dec 2026 18:19:24 +0000</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Mais segurança: o ChatGPT corrige sem acesso a outros arquivos do Mac e não guarda o texto das provas; a lista de atualizações agora é assinada; o registro técnico só é lido pelo seu usuário.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.3/Avalia-1.3.3.zip" type="application/octet-stream" sparkle:edSignature="fumL6RCg7apJFGFBWPbqw9CoeutWZuWH2ZjV2gAe7x2nb161iVLVrVC5mMOZ4XpI6IULixMuuZkonHBk4VfRBw==" length="2772418"></enclosure>
+    </item>
     <item>
       <title>Versão 1.3.2</title>
       <pubDate>Thu, 03 Dec 2026 17:44:48 +0000</pubDate>
@@ -9,7 +19,7 @@
       <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Tela do código de dois fatores: o envelope não fica mais cortado por uma linha e sumiu o quadradinho verde entre as caixas.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.2/Avalia-1.3.2.zip" type="application/octet-stream" sparkle:edSignature="G9MlLl6SZNjIJE7OEu3xNNbh+zoELpgw31Wp2zRtT75QjYjhek43Itttj6OO15tBySaywFkf0YZYFK8GtbU7CA==" length="2770091" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.2/Avalia-1.3.2.zip" type="application/octet-stream" sparkle:edSignature="G9MlLl6SZNjIJE7OEu3xNNbh+zoELpgw31Wp2zRtT75QjYjhek43Itttj6OO15tBySaywFkf0YZYFK8GtbU7CA==" length="2770091"></enclosure>
     </item>
     <item>
       <title>Versão 1.3.1</title>
@@ -18,7 +28,7 @@
       <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Correções: a correção não trava mais em fotos e PDFs escaneados; o Gemini não fica marcado como esgotado até amanhã por um limite de 1 minuto; na tela Modelos, a lista de problemas aparece ao salvar, as etiquetas levam à parte certa e há um aviso quando você salva mesmo com problemas.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.1/Avalia-1.3.1.zip" type="application/octet-stream" sparkle:edSignature="Mcqw8SGNWdbeEPcm3FcULNprQM/4n3k9scDXT9TerT1BjtTdmo193kdo2qrJBpXBbu229XOHyZFnTs+VN6g2Dg==" length="2769167" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.1/Avalia-1.3.1.zip" type="application/octet-stream" sparkle:edSignature="Mcqw8SGNWdbeEPcm3FcULNprQM/4n3k9scDXT9TerT1BjtTdmo193kdo2qrJBpXBbu229XOHyZFnTs+VN6g2Dg==" length="2769167"></enclosure>
     </item>
     <item>
       <title>Versão 1.3.0</title>
@@ -27,7 +37,7 @@
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Modelos de correção com Referências: envie o trecho exato do manual da faculdade ou da ABNT (print, PDF, Word ou texto) e a IA consulta ao corrigir. Antes de salvar qualquer modelo, o Avalia confere se há partes incoerentes, repetidas ou com valores que não batem e mostra exatamente onde estão.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.0/Avalia-1.3.0.zip" type="application/octet-stream" sparkle:edSignature="RlWUWRPm9t8+B4PMTI2ABVRNwfwxh1zfZ4MSGz9OD4ajzcysbDXilMJJGrw6YCMC69M+Js8WiEhpKCoUwHbvAQ==" length="2761761" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.3.0/Avalia-1.3.0.zip" type="application/octet-stream" sparkle:edSignature="RlWUWRPm9t8+B4PMTI2ABVRNwfwxh1zfZ4MSGz9OD4ajzcysbDXilMJJGrw6YCMC69M+Js8WiEhpKCoUwHbvAQ==" length="2761761"></enclosure>
     </item>
     <item>
       <title>Versão 1.2.0</title>
@@ -36,7 +46,7 @@
       <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Agora cada professor entra com a própria conta. Quem ainda não tem acesso faz o pedido pelo app e o administrador libera. Novidades: telas de entrar, pedir acesso e código por e-mail, aba Conta nos Ajustes e área de acessos para o administrador.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.2.0/Avalia-1.2.0.zip" type="application/octet-stream" sparkle:edSignature="hKoIJ58NhSfWuS3vYP1VhC2wSdWveT5LNHpvmz7qzQwaNLsDr9TCeNQxb0PxZWUNZnooeXK7PuwjxsNantRNCQ==" length="2646709" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.2.0/Avalia-1.2.0.zip" type="application/octet-stream" sparkle:edSignature="hKoIJ58NhSfWuS3vYP1VhC2wSdWveT5LNHpvmz7qzQwaNLsDr9TCeNQxb0PxZWUNZnooeXK7PuwjxsNantRNCQ==" length="2646709"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.12</title>
@@ -45,7 +55,7 @@
       <sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Correção mais rigorosa (a IA analisa cada critério antes de dar os pontos). Arquivo que não combina com o modelo de correção é avisado na hora, para a fila e não vai para o histórico nem conta no limite do Gemini.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.12/Avalia-1.1.12.zip" type="application/octet-stream" sparkle:edSignature="WZ59BWRngjFuLk6/r7Yej/SMqdDPtsgul+pMbYB3rxS+BCZihWHSvmLzAV10GNt3t0b0NnUYM9z/fzugLJOADg==" length="2354180" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.12/Avalia-1.1.12.zip" type="application/octet-stream" sparkle:edSignature="WZ59BWRngjFuLk6/r7Yej/SMqdDPtsgul+pMbYB3rxS+BCZihWHSvmLzAV10GNt3t0b0NnUYM9z/fzugLJOADg==" length="2354180"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.11</title>
@@ -54,7 +64,7 @@
       <sparkle:shortVersionString>1.1.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Gemini: quando os modelos mais novos estão sobrecarregados, o app passa a tentar logo os de outra linha (lite e 2.5), que costumam ter folga.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.11/Avalia-1.1.11.zip" type="application/octet-stream" sparkle:edSignature="KJUTWsHKEMeM037+db8hS3MPXO52Hh99omlfg8aM5HKQhPgNVJx90RqEfA475ygnHOML4RO+fN01P+Kcmzq9DQ==" length="2349294" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.11/Avalia-1.1.11.zip" type="application/octet-stream" sparkle:edSignature="KJUTWsHKEMeM037+db8hS3MPXO52Hh99omlfg8aM5HKQhPgNVJx90RqEfA475ygnHOML4RO+fN01P+Kcmzq9DQ==" length="2349294"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.10</title>
@@ -63,7 +73,7 @@
       <sparkle:shortVersionString>1.1.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Gemini: quando um modelo está sobrecarregado, o app passa a tentar os outros Flash na ordem certa (do mais novo para o mais velho), deixando por último os modelos sem cota grátis.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.10/Avalia-1.1.10.zip" type="application/octet-stream" sparkle:edSignature="Gzu80uHQXhdah3CBxw953+KM3ZwFI4eJOYQcIjcePOIr390AHnC4sril5oROBUJePwU6+Gw/Y0tVQ8a4YeW+Bg==" length="2345408" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.10/Avalia-1.1.10.zip" type="application/octet-stream" sparkle:edSignature="Gzu80uHQXhdah3CBxw953+KM3ZwFI4eJOYQcIjcePOIr390AHnC4sril5oROBUJePwU6+Gw/Y0tVQ8a4YeW+Bg==" length="2345408"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.9</title>
@@ -72,7 +82,7 @@
       <sparkle:shortVersionString>1.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Gemini: se um modelo estiver sobrecarregado ou no limite, o app tenta outro sozinho. Só as correções que deram certo contam, com limite de 30 por dia em cada conta.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.9/Avalia-1.1.9.zip" type="application/octet-stream" sparkle:edSignature="ndRJd9YKnNhkr9rYoWIBt0M+cUwgYS8+0Spvy3BfQBizJ2a+5Kc10+hT+7eooW1NDhIcjJe2aBi6Q45eZ+75AQ==" length="2335720" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.9/Avalia-1.1.9.zip" type="application/octet-stream" sparkle:edSignature="ndRJd9YKnNhkr9rYoWIBt0M+cUwgYS8+0Spvy3BfQBizJ2a+5Kc10+hT+7eooW1NDhIcjJe2aBi6Q45eZ+75AQ==" length="2335720"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.8</title>
@@ -81,7 +91,7 @@
       <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Mais segurança: a IA só lê o documento que está sendo corrigido, o registro de erros não guarda texto dos alunos, arquivos .avalia de outros professores são conferidos antes de entrar e o app ganhou a proteção reforçada do macOS.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.8/Avalia-1.1.8.zip" type="application/octet-stream" sparkle:edSignature="/J58XM1XPYHUEE4xZv1yMW4oTr6+zI3TV2NhuTF/zKarsaUqulD96t+EEeZo2wVx40eEaSzpmLufUNoSwKjbAg==" length="2809048" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.8/Avalia-1.1.8.zip" type="application/octet-stream" sparkle:edSignature="/J58XM1XPYHUEE4xZv1yMW4oTr6+zI3TV2NhuTF/zKarsaUqulD96t+EEeZo2wVx40eEaSzpmLufUNoSwKjbAg==" length="2809048"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.7</title>
@@ -90,7 +100,7 @@
       <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Visão geral da turma em PDF: média geral, nota de cada aluno e cada questão ou critério com os comentários. Vale para prova e trabalho.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.7/Avalia-1.1.7.zip" type="application/octet-stream" sparkle:edSignature="D3IqirUUg6Ep6uXG/os1vRtIJ601EzCtCWXRpzy9I2JQndgrfXlidiDuM6puPFsJID/hIHvarZ67gz3ZWScPAA==" length="2804143" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.7/Avalia-1.1.7.zip" type="application/octet-stream" sparkle:edSignature="D3IqirUUg6Ep6uXG/os1vRtIJ601EzCtCWXRpzy9I2JQndgrfXlidiDuM6puPFsJID/hIHvarZ67gz3ZWScPAA==" length="2804143"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.6</title>
@@ -99,7 +109,7 @@
       <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Nenhuma IA é obrigatória: escolha Claude, ChatGPT ou Gemini (grátis). Ajustes dentro do app, escolha de modelo para cada IA e Atualizar que renova também os modelos.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.6/Avalia-1.1.6.zip" type="application/octet-stream" sparkle:edSignature="wEqDzp84+jDL9zlPA3FnEp+ytH2//J4fKQAKB2T5L6gt7cZytzYxpdYC83UsCiLrYKOOw4Id8pZGxpW27gpoBQ==" length="2741380" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.6/Avalia-1.1.6.zip" type="application/octet-stream" sparkle:edSignature="wEqDzp84+jDL9zlPA3FnEp+ytH2//J4fKQAKB2T5L6gt7cZytzYxpdYC83UsCiLrYKOOw4Id8pZGxpW27gpoBQ==" length="2741380"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.5</title>
@@ -108,7 +118,7 @@
       <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>A chave do Gemini não pede mais a senha do Mac a cada atualização.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.5/Avalia-1.1.5.zip" type="application/octet-stream" sparkle:edSignature="X7VssqgR3Kb62MDNA0LyRdFp/JrKo0o6WkqCX+v8RnXO7W9nfGb+KsPJy7/Zvw9Zjx1swUXp32LXJaBNEz1GAw==" length="2704154" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.5/Avalia-1.1.5.zip" type="application/octet-stream" sparkle:edSignature="X7VssqgR3Kb62MDNA0LyRdFp/JrKo0o6WkqCX+v8RnXO7W9nfGb+KsPJy7/Zvw9Zjx1swUXp32LXJaBNEz1GAw==" length="2704154"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.4</title>
@@ -117,7 +127,7 @@
       <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Painel do aluno mais limpo, com os botões numa linha só. Avisos de atualização no visual do Avalia.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.4/Avalia-1.1.4.zip" type="application/octet-stream" sparkle:edSignature="oi2SicfU6nBlsuD8eu1SJ7Wtn8o/UHhybJ9YIVCfA5jOmHgmLMP+FUUKjPdui10+4+3tddv+oTMhBl7XfFWuDQ==" length="2702139" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.4/Avalia-1.1.4.zip" type="application/octet-stream" sparkle:edSignature="oi2SicfU6nBlsuD8eu1SJ7Wtn8o/UHhybJ9YIVCfA5jOmHgmLMP+FUUKjPdui10+4+3tddv+oTMhBl7XfFWuDQ==" length="2702139"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.3</title>
@@ -126,7 +136,7 @@
       <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>O app acha versões novas assim que elas são publicadas.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.3/Avalia-1.1.3.zip" type="application/octet-stream" sparkle:edSignature="WwqDsUiNcm1O3wj2CVanAo5lIUcChyv5BsDbVRBh8xSLPHZr39DG2OM4G4UFDK18MCex6jcPFFb3XPY8T4XdBA==" length="2662137" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.3/Avalia-1.1.3.zip" type="application/octet-stream" sparkle:edSignature="WwqDsUiNcm1O3wj2CVanAo5lIUcChyv5BsDbVRBh8xSLPHZr39DG2OM4G4UFDK18MCex6jcPFFb3XPY8T4XdBA==" length="2662137"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.2</title>
@@ -135,7 +145,7 @@
       <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>O app procura atualizações ao abrir e ao voltar para a frente. Menu dos Ajustes sem nomes cortados.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.2/Avalia-1.1.2.zip" type="application/octet-stream" sparkle:edSignature="ZaSK3Km9g72ReD2j3uoPzk5Lz4HSCjShzLSlNHP4ovAVMLckXPwMU4bWt44ynRHXk9UaqovEYRM8/WwxH4S/BQ==" length="2656185" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.2/Avalia-1.1.2.zip" type="application/octet-stream" sparkle:edSignature="ZaSK3Km9g72ReD2j3uoPzk5Lz4HSCjShzLSlNHP4ovAVMLckXPwMU4bWt44ynRHXk9UaqovEYRM8/WwxH4S/BQ==" length="2656185"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.1</title>
@@ -144,7 +154,7 @@
       <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Correções de layout em janela menor: botões da tela Corrigir com o mesmo tamanho, cartões com a mesma altura, botões da visão geral e rodapé do aluno não quebram mais.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.1/Avalia-1.1.1.zip" type="application/octet-stream" sparkle:edSignature="/FZtcU/bU4qHCdrCIR+shseLe3T57hoGRAzpwZoMcJgmBeQpGrR949sSprSSGT5iWVXNHZ6NZ6ajvPqTeRlLCQ==" length="2651074" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.1/Avalia-1.1.1.zip" type="application/octet-stream" sparkle:edSignature="/FZtcU/bU4qHCdrCIR+shseLe3T57hoGRAzpwZoMcJgmBeQpGrR949sSprSSGT5iWVXNHZ6NZ6ajvPqTeRlLCQ==" length="2651074"></enclosure>
     </item>
     <item>
       <title>Versão 1.1.0</title>
@@ -153,7 +163,10 @@
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Primeira versão com atualização automática. Novidades: comparação de correções, visão geral em PDF por aluno, relatório da turma, aviso de respostas parecidas, correção em segundo plano e gasto de cota por correção.</p>]]></description>
-      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.0/Avalia-1.1.0.zip" type="application/octet-stream" sparkle:edSignature="0SsgYnzNGGB+A5EgCMS+AVb2M30Vfan+/Mvleva9xIROLNM5Ofv2EUrgQ7iE7292R0B01KqqDjHJ/Y6ogQR2Bg==" length="2642878" />
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.1.0/Avalia-1.1.0.zip" type="application/octet-stream" sparkle:edSignature="0SsgYnzNGGB+A5EgCMS+AVb2M30Vfan+/Mvleva9xIROLNM5Ofv2EUrgQ7iE7292R0B01KqqDjHJ/Y6ogQR2Bg==" length="2642878"></enclosure>
     </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: 36/KcxmUetKM3UsNQJFlzILvZ508+2Znqsdv3XfZaTb8zyWDGcabJ33iQmnfb7kyDBHuQNUjhonOtjKVefrDAw==
+length: 15237
+-->
