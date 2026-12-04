@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.4.3</title>
+      <pubDate>Fri, 04 Dec 2026 11:56:16 +0000</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>O professor pode ajustar a nota à mão (de um item ou a final) e voltar à nota da IA. 'Salvar e continuar' no aviso de sair sem salvar. Arquivo que não combina com o modelo é avisado uma vez só. Botão para abrir o modelo direto da tela Corrigir. Corrigido o aviso da importação que aparecia em todos os modelos.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.4.3/Avalia-1.4.3.zip" type="application/octet-stream" sparkle:edSignature="aD+RxfJs3g5SPytg/eblAMh9RN1M6sWPnus8yoxbLrL6aI27BZDkt1qgZvkRivT8N9r23baq0QnMAguCw7TbBw==" length="2879627"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.4.2</title>
       <pubDate>Thu, 03 Dec 2026 23:02:29 +0000</pubDate>
       <sparkle:version>54</sparkle:version>
@@ -194,6 +203,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YgPkDyLsC7zL0ihYUVSUyEtL1NFTChMIrawl/U+Th+u716eDa4uKAi0eHXEWuAHxHBq7JeohZY6rN+Iv4IpBCw==
-length: 17692
+edSignature: yE1KQFmr/KoSBEJPj6zOZkJcii9351R2dnFeweeWCqOvCeq51bJYdSMATh6ZdCNkRO6EM7v3tXy7+Dn1L7LnBQ==
+length: 18657
 -->
