@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.4.4</title>
+      <pubDate>Wed, 09 Dec 2026 21:20:03 +0000</pubDate>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Os botões de confirmar voltaram a funcionar: apagar correção, histórico, modelo, aluno e conta de IA.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.4.4/Avalia-1.4.4.zip" type="application/octet-stream" sparkle:edSignature="qpfRvDLbpiY/sxHP53Rxz84u1Hr9qFMA+aiYK2d41Bt+GveQ58gaPiJxGQOf2Rlv1huB/PbnfuCCwC4dWT9YAg==" length="2880735"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.4.3</title>
       <pubDate>Fri, 04 Dec 2026 11:56:16 +0000</pubDate>
       <sparkle:version>60</sparkle:version>
@@ -203,6 +212,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: yE1KQFmr/KoSBEJPj6zOZkJcii9351R2dnFeweeWCqOvCeq51bJYdSMATh6ZdCNkRO6EM7v3tXy7+Dn1L7LnBQ==
-length: 18657
+edSignature: f4nTWj3ol9O/cXDB5jSBRTigGot7ulzKrAwIe0Ax2nHkRTfQo1j9FoQ44ciV8Pn5SeUSvIOOF9SCD1ekXrUFBA==
+length: 19408
 -->
