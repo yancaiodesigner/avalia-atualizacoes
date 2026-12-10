@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.5.0</title>
+      <pubDate>Thu, 10 Dec 2026 12:26:29 +0000</pubDate>
+      <sparkle:version>71</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Nova aba Turmas: crie turmas e envie para elas as correções (do resultado ou várias de uma vez pelo Histórico). Os alunos são ligados pelo nome completo, sem IA; nome incompleto é avisado e você liga à mão. Lista de alunos com busca, nome editável, nota por trabalho ou prova, marcação de 'Não entregou' e 'Não pôde participar', e visão geral da turma em PDF por atividade (a média só conta quem fez).</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.5.0/Avalia-1.5.0.zip" type="application/octet-stream" sparkle:edSignature="KUgXf8wgCUM43PbBXoGFE2rZSsqUPwA16TXtoBF3ePd9d/T5Yw0hi8gKJ9CiEKF/KMfvw/iwpmIjiQPAlmNACw==" length="3065714"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.4.5</title>
       <pubDate>Thu, 10 Dec 2026 12:08:58 +0000</pubDate>
       <sparkle:version>68</sparkle:version>
@@ -221,6 +230,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rEKx5xHxKC8zdkECxqAF+14zZbgFAraM5u/yaA3dwP8wyvMWKJ3W25ZUSm6tHbnvLdcpsMOD8KJncwjyMNkFBQ==
-length: 20304
+edSignature: x7+JS6Uhm7Gcd0+iUE5bTCDikU5FSUfPvCaZf2U47itAALfKlkMLQi38C/b4AnlPF4uDhoenEI8vczfJA2diAw==
+length: 21369
 -->
