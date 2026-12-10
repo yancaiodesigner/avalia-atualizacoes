@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.4.5</title>
+      <pubDate>Thu, 10 Dec 2026 12:08:58 +0000</pubDate>
+      <sparkle:version>68</sparkle:version>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Trabalhos em dupla ou trio: o resultado e o histórico mostram um cartão por trabalho com os alunos dentro, a contagem diz quantos trabalhos e alunos, e o menu de PDF ganhou a visão geral de cada trabalho. O PDF da turma traz as notas por trabalho.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.4.5/Avalia-1.4.5.zip" type="application/octet-stream" sparkle:edSignature="L9UoCzz8gBrr+jcH7H094jEvKa5Dyq7vAuPjS+sAOB5NA4f8kxlpRCO5SSKEGbaKGtRJUFQkZ31AWyszbFtQAw==" length="2918965"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.4.4</title>
       <pubDate>Wed, 09 Dec 2026 21:20:03 +0000</pubDate>
       <sparkle:version>65</sparkle:version>
@@ -212,6 +221,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: f4nTWj3ol9O/cXDB5jSBRTigGot7ulzKrAwIe0Ax2nHkRTfQo1j9FoQ44ciV8Pn5SeUSvIOOF9SCD1ekXrUFBA==
-length: 19408
+edSignature: rEKx5xHxKC8zdkECxqAF+14zZbgFAraM5u/yaA3dwP8wyvMWKJ3W25ZUSm6tHbnvLdcpsMOD8KJncwjyMNkFBQ==
+length: 20304
 -->
