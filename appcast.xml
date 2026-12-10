@@ -4,6 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Avalia</title>
     <item>
+      <title>Versão 1.5.1</title>
+      <pubDate>Thu, 10 Dec 2026 21:04:00 +0000</pubDate>
+      <sparkle:version>74</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Turmas: em cada trabalho ou prova, o menu Visão geral (PDF) agora traz a visão geral da turma, de cada aluno e de cada trabalho (todos de uma vez). Cabeçalho mais organizado.</p>]]></description>
+      <enclosure url="https://github.com/yancaiodesigner/avalia-atualizacoes/releases/download/v1.5.1/Avalia-1.5.1.zip" type="application/octet-stream" sparkle:edSignature="/2WmkuWFh2+tKBjGGcWh1ZkfOXTHTcA4ZdaTmxLKDETTdd9u7STqtqvcEhUCyER1M6B2usb5PWKGsKsyfjUxBQ==" length="3070596"></enclosure>
+    </item>
+    <item>
       <title>Versão 1.5.0</title>
       <pubDate>Thu, 10 Dec 2026 12:26:29 +0000</pubDate>
       <sparkle:version>71</sparkle:version>
@@ -230,6 +239,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: x7+JS6Uhm7Gcd0+iUE5bTCDikU5FSUfPvCaZf2U47itAALfKlkMLQi38C/b4AnlPF4uDhoenEI8vczfJA2diAw==
-length: 21369
+edSignature: XnJAapCrf64DKcWOcXUfvtH4vbIKFVRx36HeYcYUw1+56Bi3w9EEMX9/dgq3s5Jk7RquMQlY/R0ugpAIuIjsCg==
+length: 22192
 -->
